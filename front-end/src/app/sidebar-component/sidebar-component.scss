@@ -1,0 +1,19 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  height: 100vh; /* full height of viewport */
+  // background-color: #fff; /* optional */
+  overflow-y: auto; /* scrollable if chat list is long */
+}
+
+.sidebar-title {
+  margin: 16px;
+}
+
+.sidebar-actions {
+  margin-top: auto; /* pushes it to bottom */
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}

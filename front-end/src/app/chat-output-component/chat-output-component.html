@@ -1,0 +1,5 @@
+@if (isCodeBlock()) {
+<ngx-monaco-editor [options]="editorOptions" [(ngModel)]="code" />
+} @else {
+<markdown [data]="content"></markdown>
+}

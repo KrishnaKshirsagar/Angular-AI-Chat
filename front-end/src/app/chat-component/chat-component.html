@@ -1,0 +1,27 @@
+<div class="chat-container">
+  <div class="messages">
+    @for (msg of messages; track msg) {
+    <div>
+      <strong>{{ msg.role }}:</strong>
+      <app-chat-output [content]="msg.content"></app-chat-output>
+    </div>
+    }
+  </div>
+
+  <div class="chat-input-wrapper">
+    <form (ngSubmit)="sendMessage()" class="chat-input">
+      <mat-form-field class="full-width" appearance="outline">
+        <textarea
+          matInput
+          [(ngModel)]="userInput"
+          name="userInput"
+          placeholder="Type your message"
+          (keydown.enter)="handleEnter($event)"
+        ></textarea>
+      </mat-form-field>
+      <button mat-icon-button type="submit" color="primary">
+        <mat-icon>send</mat-icon>
+      </button>
+    </form>
+  </div>
+</div>

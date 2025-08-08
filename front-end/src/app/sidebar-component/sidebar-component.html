@@ -1,0 +1,16 @@
+<aside class="sidebar">
+  <h3 class="sidebar-title">Chat History</h3>
+  <mat-list>
+    @for (chat of chatHistory; track chat) {
+    <mat-list-item>
+      <mat-icon matListIcon>chat</mat-icon>
+      <span matLine>{{ chat.title }}</span>
+    </mat-list-item>
+    }
+  </mat-list>
+
+  <div class="sidebar-actions">
+    <button mat-raised-button color="primary">Login</button>
+    <button mat-stroked-button color="warn">Logout</button>
+  </div>
+</aside>

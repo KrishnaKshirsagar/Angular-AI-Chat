@@ -1,0 +1,19 @@
+<mat-sidenav-container class="app-container">
+  <mat-sidenav
+    class="app-sidenav"
+    [mode]="isMobile ? 'over' : 'side'"
+    [(opened)]="isSidebarOpen"
+  >
+    <app-sidebar />
+  </mat-sidenav>
+
+  <mat-sidenav-content>
+    <mat-toolbar color="primary" class="app-toolbar">
+      <button mat-icon-button (click)="toggleSidebar()">
+        <mat-icon>menu</mat-icon>
+      </button>
+      <span>AI Chat</span>
+    </mat-toolbar>
+    <app-chat />
+  </mat-sidenav-content>
+</mat-sidenav-container>
